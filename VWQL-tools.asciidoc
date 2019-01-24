@@ -1,7 +1,11 @@
 Functionally equvalent element for vgql editor:
 
 [%interactive]
-* [] Pattern
+* [*] Pattern
+
+asd
+
+* asd
 ** [ ] Pattern
 ** [ ] Parameter
 ** [ ] Pattern Body
