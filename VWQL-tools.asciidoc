@@ -1,0 +1,28 @@
+Functionally equvalent element for vgql editor:
+
+[%interactive]
+* [] Pattern
+** [ ] Pattern
+** [ ] Parameter
+** [ ] Pattern Body
+* [] Constraints
+** [ ] Path Expression
+** [ ] Compare
+** [ ] Check
+** [ ] Pattern Composition
+* [] Tools
+** [ ] Set negative
+** [ ] Set Transitive
+** [ ] Reference
+* [] Expression
+** [ ] Variable
+** [ ] Enum Literal
+** [ ] Function Evaluation
+** [ ] String Literal
+** [ ] Aggregated Value
+** [ ] Boolean Literal
+** [ ] Number Literal
+
+
+
+
