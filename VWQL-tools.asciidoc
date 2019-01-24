@@ -1,14 +1,7 @@
 Functionally equvalent element for vgql editor:
 
 [%interactive]
-* [*] checked
-* [x] also checked
-* [ ] not checked
-*     normal list item
-
-asd
-
-* asd
+* [ ] Pattern
 ** [ ] Pattern
 ** [ ] Parameter
 ** [ ] Pattern Body
@@ -29,7 +22,4 @@ asd
 ** [ ] Aggregated Value
 ** [ ] Boolean Literal
 ** [ ] Number Literal
-
-
-
 
